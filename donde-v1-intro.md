@@ -1,4 +1,4 @@
-### DonDe algorithm v1
+### DonDe-Open algorithm 
 * any-probabilitiy any-dimension explainability 
 * (suspended)
-* 懂德算法
+* Chinese Name: 懂德算法
