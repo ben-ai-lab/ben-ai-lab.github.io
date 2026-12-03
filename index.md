@@ -5,7 +5,7 @@
 #### KAL2 algorithm 
 * natural language understanding 
 * [introduction](kal2-v1-intro)
-* (available soon)
+* (suspended)
 
 #### VIC algorithm
 * image classification 
@@ -15,7 +15,7 @@
 #### DonDe algorithm 
 * explainable AI 
 * [introduction](donde-v1-intro)
-* (suspended)
+* (available soon)
 
 ### Availability Explained 
 * (freely available): freely open source
