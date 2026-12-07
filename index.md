@@ -5,7 +5,7 @@
 #### KAL2 algorithm 
 * natural language understanding 
 * [introduction](kal2-v1-intro)
-* (suspended)
+* (available soon)
 
 #### VIC algorithm
 * image classification 

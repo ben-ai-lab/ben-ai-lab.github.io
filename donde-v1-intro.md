@@ -1,4 +1,4 @@
 ### DonDe-Open algorithm 
 * any-probabilitiy any-dimension explainability 
-* (organising paper)
+* check status on [our website](http://benai.com.cn/en/source-code/)
 * Chinese Name: 懂德算法
