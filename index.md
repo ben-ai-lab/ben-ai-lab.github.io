@@ -31,6 +31,6 @@
 * for the future of the whole human civilization
 
 ## BenAI Lab
-* [introduction](benai-intro.md)
+* [short introduction](benai-intro.md)
 * [official website](http://benai.com.cn/en/benai-lab/)
 * [官网](http://benai.com.cn/cn/benai-lab/)
