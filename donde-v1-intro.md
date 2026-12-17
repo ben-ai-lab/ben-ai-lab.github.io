@@ -1,4 +1,3 @@
-### DonDe algorithm v1
-* any-probabilitiy any-dimension explainability for structured data
-* technical report
-* (available soon)
+### DonDe-Open algorithm 
+* any-probabilitiy any-dimension explainability 
+* check development progress on [our website](http://benai.com.cn/en/source-code/)
